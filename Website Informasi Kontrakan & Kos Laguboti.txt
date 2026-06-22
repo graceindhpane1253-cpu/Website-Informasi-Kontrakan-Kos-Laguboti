@@ -1,0 +1,69 @@
+Website Informasi Kontrakan & Kos Laguboti
+
+Website Informasi Kontrakan & Kos Laguboti merupakan platform berbasis web yang dikembangkan untuk membantu masyarakat memperoleh informasi kontrakan dan kos di wilayah Kecamatan Laguboti secara mudah, cepat, dan terpusat.
+
+Website ini juga menyediakan sarana promosi bagi pemilik hunian untuk mempublikasikan informasi kontrakan atau kos yang dimiliki sehingga dapat menjangkau lebih banyak calon penyewa.
+
+
+Teknologi yang Digunakan
+
+WordPress
+WooCommerce
+PHP
+MySQL
+CSS
+JavaScript
+Elementor
+Blocksy Theme
+
+Fitur Utama
+Untuk Pengguna :
+
+Melihat daftar kontrakan dan kos
+Melihat detail informasi hunian
+Menghubungi pemilik melalui WhatsApp
+Melihat lokasi hunian melalui Google Maps
+Memberikan rating pada hunian
+
+2. Untuk Pemilik Hunian :
+
+Registrasi dan Login
+Mengajukan data kontrakan atau kos
+Mengelola hunian melalui menu **Hunian Saya**
+Melihat detail hunian yang telah dipublikasikan
+Mengubah (Edit) data hunian
+Menghapus data hunian
+Melihat statistik kunjungan hunian
+Mengakses panduan penggunaan website
+
+3. Untuk Admin :
+
+Memverifikasi data hunian yang diajukan pemilik
+Mengelola dan mempublikasikan data hunian
+Mengelola informasi yang ditampilkan pada website
+
+Fitur Tambahan
+
+View Counter (Jumlah Kunjungan Hunian)
+Statistik Hunian
+Integrasi WhatsApp
+Integrasi Google Maps
+Sistem Rating Hunian
+Panduan Pemilik Hunian
+
+Tim Pengembang
+
+Program Studi D-III Teknologi Komputer
+Institut Teknologi Del
+
+1. Grace Indah Avrilita Pane (43325016)
+2. Pretty Elisabeth Hutapea (43325013)
+3. Chrisna Supriyadi Sibarani (43325007)
+
+Website
+
+🌐 https://infokontrankoslaguboti.my.id/
+
+Tujuan Pengembangan
+
+Pengembangan website ini bertujuan untuk menyediakan media informasi hunian yang terpusat di wilayah Laguboti, memudahkan masyarakat dalam mencari kontrakan dan kos, serta membantu pemilik hunian mempromosikan properti mereka secara digital.

@@ -1,0 +1,73 @@
+.home-grid .elementor-container {
+	display: grid;
+	grid-template-columns: repeat(2, 1fr);
+	grid-gap: 35px;
+	grid-auto-flow: column;
+}
+
+.home-grid .elementor-col-50 {
+	width: 100%;
+}
+.ct-breadcrumbs {
+    display: none !important;
+}
+/* Untuk Kategori Kos */
+.product_cat-kos .price bdi::after {
+    content: " /bulan";
+    font-size: 14px;
+    color: #666;
+    font-weight: normal;
+}
+
+/* Untuk Kategori Kontrakan */
+.product_cat-kontrakan .price bdi::after {
+    content: " /tahun";
+    font-size: 14px;
+    color: #666;
+    font-weight: normal;
+}
+.statistik-hunian {
+    width: 100%;
+    border-collapse: collapse;
+    background: #fff;
+    border-radius: 8px;
+    overflow: hidden;
+    border: 1px solid #e5e5e5;
+}
+
+.statistik-hunian th {
+    background: #2d3748;
+    color: white;
+    padding: 14px;
+    text-align: center;
+    font-weight: 600;
+}
+
+.statistik-hunian td {
+    padding: 14px;
+    border-bottom: 1px solid #ececec;
+}
+
+.statistik-hunian tr:nth-child(even) {
+    background: #f8f9fa;
+}
+
+.statistik-hunian tr:hover {
+    background: #f1f5f9;
+}
+
+.statistik-ranking {
+    text-align: center;
+    font-weight: bold;
+    width: 100px;
+}
+
+.statistik-view {
+    text-align: center;
+    font-weight: 600;
+    color: #444;
+}
+
+.statistik-nama {
+    font-weight: 500;
+}
